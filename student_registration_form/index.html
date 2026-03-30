@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+</head>
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background: #f4f6f8;
+        padding: 8px;
+    }
+    form{
+        max-width: 800px;
+        margin: auto;
+        background: #ffffff;
+        padding: 25px;
+        border-radius: 8px;
+    }
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    fieldset {
+        margin-bottom: 20px;
+        border: 1px solid #ccc;
+        padding: 15px;
+    }
+
+    legend {
+        font-weight: bold;
+        padding: 0 10px;
+    }
+
+    label {
+        display: block;
+        margin-top: 12px;
+        font-weight: 600;
+    }
+
+    input,
+    select,
+    textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+    }
+
+    .inline {
+        width: auto;
+        margin-right: 10px;
+    }
+
+    .row {
+        display: flex;
+        gap: 20px;
+    }
+
+    .row div {
+        flex: 1;
+    }
+
+    button {
+        padding: 10px 20px;
+        font-size: 16px;
+        margin-top: 10px;
+
+    }
+</style>
+
+<body>
+    <form action="">
+        <h2>Student Registration Form</h2>
+        <!-- Personal Information -->
+        <fieldset> <!-- Using Semantic tag for proper tagging & professionalism -->
+            <legend>Personal Information</legend> <!-- for cut line -->
+
+            <div class="row">
+                <div>
+                    <label for="">First Name</label>
+                    <input type="text" placeholder="Enter first name" required>
+                </div>
+
+                <div>
+                    <label for="">Last Name</label>
+                    <input type="text" placeholder="Enter last name" required>
+                </div>
+            </div>
+
+            <label for="">Email</label>
+            <input type="email" placeholder="user@gmail.com" required>
+            <label for="">Password</label>
+            <input type="password" placeholder="Enter your password" required>
+            <label for="">Enter your phone number</label>
+            <input type="number" placeholder="0xxxxxxxx" required>
+            <label for="">Date of birth</label>
+            <input type="date" required>
+
+            <label for="">Gender</label>
+            <input class="inline" type="radio" name="gender"> Male
+            <input class="inline" type="radio" name="gender"> Female
+            <input class="inline" type="radio" name="gender"> Others
+        </fieldset>
+
+        <!-- Educational Details -->
+        <fieldset>
+            <legend>Edcuation Details</legend>
+            <label for="">Highest Qualification</label>
+            <select name="" id="">
+                <option value="">Select</option>
+                <option value="">Matric</option>
+                <option value="">Intermediate</option>
+                <option value="">Bachelors</option>
+                <option value="">Masters</option>
+                <option value="">Ph.D</option>
+            </select>
+
+            <label for="">Field of Study</label>
+            <select name="" id="">
+                <optgroup label="Computer Science">
+                    <option value="">Web</option>
+                    <option value="">AI/ML Engineering</option>
+                    <option value="">App Dev</option>
+                </optgroup>
+
+                <optgroup label="Engineering">
+                    <option value="">Software Engineering</option>
+                    <option value="">A.I Engineering</option>
+                </optgroup>
+            </select>
+
+            <label for="">Skills</label>
+            <input class="inline" type="checkbox"> Html
+            <input class="inline" type="checkbox"> CSS
+            <input class="inline" type="checkbox"> JavaScript
+            <input class="inline" type="checkbox"> React JS
+            <input class="inline" type="checkbox"> Node JS
+        </fieldset>
+
+        <fieldset>
+            <legend>Uploads & Preferences</legend>
+            <label for="">Upload Resume</label>
+            <input type="file">
+            <label for="">Available Time</label>
+            <input type="time">
+            <label for="">Experience level (0-10)</label>
+            <input type="range" min = "0" max="10">
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional Information</legend>
+            <label for="">About Yourself</label>
+            <textarea rows="4" placeholder="Tell something about yourself" id=""></textarea>
+            <label for="">
+                <input type="checkbox" required>
+                I agree to terms & conditions
+            </label>
+        </fieldset>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
